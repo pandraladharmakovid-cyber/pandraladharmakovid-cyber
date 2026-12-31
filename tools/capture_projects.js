@@ -3,7 +3,7 @@ const path = require('path');
 const sites = [
  ['neuron','https://neuron-drab.vercel.app'],
  ['findout','https://findout-henna.vercel.app'],
- ['aitools','https://aitoolsdirectory.bytexl.live/'],
+ ['aitools','https://ai-tools-directory-two-xi.vercel.app'],
 ];
 (async () => {
  const browser = await chromium.launch();
