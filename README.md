@@ -72,7 +72,6 @@ My work spans **private in-browser AI**, **autonomous developer agents**, **secu
 
 - 🎓 **B.Tech CSE (AI & ML)** — SMEC Hyderabad, 2025–2029
 - 🏫 **Class XII MPC** — Sri Chaitanya, 79%
-- 🏁 **HacXLerate 2026** — national Round 2
 - 📍 Hyderabad, India
 - 🎯 **Current mission:** internships, freelance builds, and collaborations in full-stack and AI engineering
 
