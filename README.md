@@ -71,7 +71,7 @@ I’m **Pandrala Dharma Kovidh**, a software-engineering student (**B.Tech CSE �
 My work spans **private in-browser AI**, **autonomous developer agents**, **security platforms**, and **production dashboards**. I care about clean architecture, evidence-based AI, and performance under real constraints.
 
 - 🎓 **B.Tech CSE (AI & ML)** — SMEC Hyderabad, 2025–2029
-- 🏫 **Class XII MPC** — Sri Chaitanya, 74%
+- 🏫 **Class XII MPC** — Sri Chaitanya, 79%
 - 🏁 **HacXLerate 2026** — national Round 2
 - 📍 Hyderabad, India
 - 🎯 **Current mission:** internships, freelance builds, and collaborations in full-stack and AI engineering
