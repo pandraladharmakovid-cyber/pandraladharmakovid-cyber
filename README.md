@@ -132,13 +132,13 @@ A curated directory of **1,012 AI tools** across **19 categories** — a practic
 
 ---
 
-## 04 · The Shelf — all 10 repositories
+## 04 · The Shelf — all 15 repositories
 
 | # | Plate | What it is | Links |
 |---|---|---|---|
-| 01 | **NEURON** | Local-first browser ML workbench | [demo](https://neuron-drab.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/NEURON) |
-| 02 | **Find_out** | AI brand impersonation / digital-risk platform | [demo](https://findout-henna.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Find_out) |
-| 03 | **AI Tools Directory** | 1,012 tools · 19 categories | [demo](https://aitoolsdirectory.bytexl.live/) · [repo](https://github.com/pandraladharmakovid-cyber/ai-tools-directory) |
+| 01 | **NEURON ★** | Local-first browser ML workbench | [demo](https://neuron-drab.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/NEURON) |
+| 02 | **Find_out ★** | AI brand impersonation / digital-risk platform | [demo](https://findout-henna.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Find_out) |
+| 03 | **AI Tools Directory ★** | 10,590 tools · 19 categories | [demo](https://ai-tools-directory-two-xi.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/ai-tools-directory) |
 | 04 | **AI Developer Agent** | Autonomous software-engineering agent | [demo](https://ai-agent-developer.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Ai-agent-developer) |
 | 05 | **FinSight** | Full-stack personal finance dashboard | [demo](https://finsight-gamma-three.vercel.app/) · [repo](https://github.com/pandraladharmakovid-cyber/Finsight) |
 | 06 | **EDITOR X** | Browser-based IDE | [demo](https://editor-x-seven.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/editor-x) |
@@ -146,6 +146,11 @@ A curated directory of **1,012 AI tools** across **19 categories** — a practic
 | 08 | **RideLink** | Book Uber rides for others from shared location | [repo](https://github.com/pandraladharmakovid-cyber/book-ride-for-others) |
 | 09 | **Unrestricted AI Interface** | Experimental AI chat interface | [repo](https://github.com/pandraladharmakovid-cyber/unrestricted-ai-interface) |
 | 10 | **Python DSA** | Data structures & algorithms practice | [repo](https://github.com/pandraladharmakovid-cyber/py-dsa-) |
+| 11 | **AegisFlow ★** | Layer-7 traffic controller / reverse-proxy load balancer | [demo](https://aegisflow-rose.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/AegisFlow) |
+| 12 | **BriefReady** | Client messages into verified, reviewable draft briefs | [demo](https://briefready-kappa.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/BriefReady) |
+| 13 | **MINOR ★** | Android child-safety site & app — protection without restricting freedom | [demo](https://minor-app-ashy.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Minor-) |
+| 14 | **Portfolio ★** | Cinematic WebGL portfolio — night-orchard scroll experience | [demo](https://kovidh-portfolio.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/portfolio) |
+| 15 | **QuickLink Studio** | Full-stack URL shortener & click-analytics dashboard | [repo](https://github.com/pandraladharmakovid-cyber/Full-Stack-URL-Shortener-Click-Analytics-Dashboard) |
 
 ---
 
