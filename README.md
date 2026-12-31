@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://pandraladharmakovid-cyber.github.io/pandraladharmakovid-cyber/sketchbook/">
-  <img src="https://raw.githubusercontent.com/pandraladharmakovid-cyber/pandraladharmakovid-cyber/main/assets/page-turn.gif" width="100%" alt="Pandrala Dharma Kovidh — a physically flipping portfolio sketchbook. Click to open the interactive book."/>
+  <img src="https://raw.githubusercontent.com/pandraladharmakovid-cyber/pandraladharmakovid-cyber/main/assets/page-turn-v2.gif" width="100%" alt="Pandrala Dharma Kovidh — a physically flipping portfolio sketchbook. Click to open the interactive book."/>
 </a>
 
 <br><br>
