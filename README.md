@@ -121,10 +121,10 @@ AI digital-risk platform protecting brands from online impersonation. Scans soci
 <td width="33%" valign="top">
 
 ### 🧰 AI Tools Directory
-A curated directory of **1,012 AI tools** across **19 categories** — a practical map of the AI tool landscape.  
+A curated directory of **10,590 AI tools** across **19 categories** — a practical map of the AI tool landscape.  
 `JavaScript · Curation · Search`
 
-[Live demo](https://aitoolsdirectory.bytexl.live/) · [Source](https://github.com/pandraladharmakovid-cyber/ai-tools-directory)
+[Live demo](https://ai-tools-directory-two-xi.vercel.app) · [Source](https://github.com/pandraladharmakovid-cyber/ai-tools-directory)
 
 </td>
 </tr>
@@ -139,17 +139,17 @@ A curated directory of **1,012 AI tools** across **19 categories** — a practic
 | 01 | **NEURON ★** | Local-first browser ML workbench | [demo](https://neuron-drab.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/NEURON) |
 | 02 | **Find_out ★** | AI brand impersonation / digital-risk platform | [demo](https://findout-henna.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Find_out) |
 | 03 | **AI Tools Directory ★** | 10,590 tools · 19 categories | [demo](https://ai-tools-directory-two-xi.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/ai-tools-directory) |
-| 04 | **AI Developer Agent** | Autonomous software-engineering agent | [demo](https://ai-agent-developer.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Ai-agent-developer) |
-| 05 | **FinSight** | Full-stack personal finance dashboard | [demo](https://finsight-gamma-three.vercel.app/) · [repo](https://github.com/pandraladharmakovid-cyber/Finsight) |
-| 06 | **EDITOR X** | Browser-based IDE | [demo](https://editor-x-seven.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/editor-x) |
-| 07 | **PhishGuard** | Phishing simulation / security awareness | [demo](https://phishing-simulation-tool.bytexl.live/) · [repo](https://github.com/pandraladharmakovid-cyber/phishguard-phishing-simulation) |
-| 08 | **RideLink** | Book Uber rides for others from shared location | [repo](https://github.com/pandraladharmakovid-cyber/book-ride-for-others) |
-| 09 | **Unrestricted AI Interface** | Experimental AI chat interface | [repo](https://github.com/pandraladharmakovid-cyber/unrestricted-ai-interface) |
-| 10 | **Python DSA** | Data structures & algorithms practice | [repo](https://github.com/pandraladharmakovid-cyber/py-dsa-) |
-| 11 | **AegisFlow ★** | Layer-7 traffic controller / reverse-proxy load balancer | [demo](https://aegisflow-rose.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/AegisFlow) |
-| 12 | **BriefReady** | Client messages into verified, reviewable draft briefs | [demo](https://briefready-kappa.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/BriefReady) |
-| 13 | **MINOR ★** | Android child-safety site & app — protection without restricting freedom | [demo](https://minor-app-ashy.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Minor-) |
-| 14 | **Portfolio ★** | Cinematic WebGL portfolio — night-orchard scroll experience | [demo](https://kovidh-portfolio.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/portfolio) |
+| 04 | **AegisFlow ★** | Layer-7 traffic controller / reverse-proxy load balancer | [demo](https://aegisflow-rose.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/AegisFlow) |
+| 05 | **MINOR ★** | Android child-safety site & app — protection without restricting freedom | [demo](https://minor-app-ashy.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Minor-) |
+| 06 | **Portfolio ★** | Cinematic WebGL portfolio — night-orchard scroll experience | [demo](https://kovidh-portfolio.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/portfolio) |
+| 07 | **AI Developer Agent** | Autonomous software-engineering agent | [demo](https://ai-agent-developer.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/Ai-agent-developer) |
+| 08 | **FinSight** | Full-stack personal finance dashboard | [demo](https://finsight-gamma-three.vercel.app/) · [repo](https://github.com/pandraladharmakovid-cyber/Finsight) |
+| 09 | **EDITOR X** | Browser-based IDE | [demo](https://editor-x-seven.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/editor-x) |
+| 10 | **PhishGuard** | Phishing simulation / security awareness | [demo](https://phishing-simulation-tool.bytexl.live/) · [repo](https://github.com/pandraladharmakovid-cyber/phishguard-phishing-simulation) |
+| 11 | **RideLink** | Book Uber rides for others from shared location | [repo](https://github.com/pandraladharmakovid-cyber/book-ride-for-others) |
+| 12 | **Unrestricted AI Interface** | Experimental AI chat interface | [repo](https://github.com/pandraladharmakovid-cyber/unrestricted-ai-interface) |
+| 13 | **Python DSA** | Data structures & algorithms practice | [repo](https://github.com/pandraladharmakovid-cyber/py-dsa-) |
+| 14 | **BriefReady** | Client messages into verified, reviewable draft briefs | [demo](https://briefready-kappa.vercel.app) · [repo](https://github.com/pandraladharmakovid-cyber/BriefReady) |
 | 15 | **QuickLink Studio** | Full-stack URL shortener & click-analytics dashboard | [repo](https://github.com/pandraladharmakovid-cyber/Full-Stack-URL-Shortener-Click-Analytics-Dashboard) |
 
 ---
@@ -158,9 +158,9 @@ A curated directory of **1,012 AI tools** across **19 categories** — a practic
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECTS-10-9a6a3e?style=for-the-badge&labelColor=2b2721" alt="10 projects"/>
+<img src="https://img.shields.io/badge/PROJECTS-15-9a6a3e?style=for-the-badge&labelColor=2b2721" alt="15 projects"/>
 <img src="https://img.shields.io/badge/SKILLS-30-9a6a3e?style=for-the-badge&labelColor=2b2721" alt="30 skills"/>
-<img src="https://img.shields.io/badge/AI_TOOLS_INDEXED-1012-9a6a3e?style=for-the-badge&labelColor=2b2721" alt="1012 AI tools"/>
+<img src="https://img.shields.io/badge/AI_TOOLS_INDEXED-10590-9a6a3e?style=for-the-badge&labelColor=2b2721" alt="10,590 AI tools"/>
 <img src="https://img.shields.io/badge/HACXLERATE_2026-ROUND_2-9a6a3e?style=for-the-badge&labelColor=2b2721" alt="HacXLerate Round 2"/>
 
 <br><br>
