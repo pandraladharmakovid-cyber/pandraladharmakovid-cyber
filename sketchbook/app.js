@@ -12,25 +12,30 @@ const N = 32, BETA = 0.62, VDIV = 12;
 const K_COMMIT=170, C_COMMIT=26, K_CANCEL=150, C_CANCEL=24;
 const GH='https://github.com/pandraladharmakovid-cyber';
 const MODALS = {
-  builder:{title:'Pandrala Dharma Kovidh', kicker:'The Builder', body:`<p>Software-engineering student (B.Tech CSE · AI &amp; ML) and full-stack developer in Hyderabad, India. I build private in-browser AI, autonomous developer agents, security platforms, and production dashboards.</p><p><b>Education:</b> SMEC Hyderabad, 2025–2029 · Class XII MPC, Sri Chaitanya, 74%.</p><p><b>Mission:</b> internships, freelance builds, and collaborations in full-stack and AI engineering.</p>`, links:[['Portfolio','https://kovidh-portfolio.vercel.app'],['Résumé','https://app.bytexl.ai/resumes/shared/611026827939610b4d9529c4'],['byteXL','https://app.bytexl.ai/@pandraladharmakovidh']]},
-  neuron:{title:'NEURON', kicker:'Plate 01 · AI / ML', body:`<p>A local-first machine-learning workbench in the browser. Organize examples, train bounded models on-device, compare versions, and export only when you choose.</p><p class="stack">TypeScript · TensorFlow.js · WebRTC · IndexedDB</p>`, links:[['Live demo','https://neuron-drab.vercel.app'],['Source',GH+'/NEURON']]},
-  findout:{title:'Find_out', kicker:'Plate 02 · Security', body:`<p>AI digital-risk platform protecting brands from online impersonation. Scans social media and app stores, detecting look-alike names and cloned accounts.</p><p class="stack">AI · Digital Risk · Brand Protection</p>`, links:[['Live demo','https://findout-henna.vercel.app'],['Source',GH+'/Find_out']]},
-  aitools:{title:'AI Tools Directory', kicker:'Plate 03 · Directory', body:`<p>A curated directory of 1,012 AI tools organized across 19 categories — a practical map of the AI tool landscape.</p><p class="stack">JavaScript · Curation · Search</p>`, links:[['Live demo','https://aitoolsdirectory.bytexl.live/'],['Source',GH+'/ai-tools-directory']]},
-  agent:{title:'AI Developer Agent', kicker:'Plate 04', body:`<p>Autonomous AI-powered software engineering system: understands tasks, plans execution, analyzes files, and runs dev tools.</p><p class="stack">Agents · Automation</p>`, links:[['Live demo','https://ai-agent-developer.vercel.app'],['Source',GH+'/Ai-agent-developer']]},
-  finsight:{title:'FinSight', kicker:'Plate 05 · Finance', body:`<p>Full-stack personal finance dashboard: accounts, transactions, budgets, savings goals, debts, and recurring payments.</p><p class="stack">React · Node · PostgreSQL</p>`, links:[['Live demo','https://finsight-gamma-three.vercel.app/'],['Source',GH+'/Finsight']]},
-  editorx:{title:'EDITOR X', kicker:'Plate 06', body:`<p>Browser-based development environment — a full IDE experience, anywhere.</p><p class="stack">Web IDE</p>`, links:[['Live demo','https://editor-x-seven.vercel.app'],['Source',GH+'/editor-x']]},
-  phishguard:{title:'PhishGuard', kicker:'Plate 07', body:`<p>Phishing simulation platform for security-awareness training and cybersecurity education.</p><p class="stack">Security · Education</p>`, links:[['Live demo','https://phishing-simulation-tool.bytexl.live/'],['Source',GH+'/phishguard-phishing-simulation']]},
-  ridelink:{title:'RideLink', kicker:'Plate 08', body:`<p>Android app that simplifies booking Uber rides for others by turning shared location into pickup and destination data.</p><p class="stack">Android · Location</p>`, links:[['Source',GH+'/book-ride-for-others']]},
-  unrestricted:{title:'Unrestricted AI Interface', kicker:'Plate 09', body:`<p>Experimental AI interface exploring the boundaries of AI-powered chat and interaction.</p><p class="stack">Experiment · AI</p>`, links:[['Source',GH+'/unrestricted-ai-interface']]},
-  pydsa:{title:'Python DSA', kicker:'Plate 10', body:`<p>A steady practice of data structures and algorithms in Python — the quiet gym behind the shipped work.</p><p class="stack">Python · DSA</p>`, links:[['Source',GH+'/py-dsa-']]},
+  builder:{title:'Pandrala Dharma Kovidh', kicker:'The Builder', body:`<p>Software-engineering student (B.Tech CSE · AI &amp; ML) and full-stack developer in Hyderabad, India. I build private in-browser AI, autonomous developer agents, security platforms, and production dashboards.</p><p><b>Education:</b> SMEC Hyderabad, 2025–2029 · Class XII MPC, Sri Chaitanya, 79%.</p><p><b>Mission:</b> internships, freelance builds, and collaborations in full-stack and AI engineering.</p>`, links:[['Portfolio','https://kovidh-portfolio.vercel.app'],['Résumé','https://app.bytexl.ai/resumes/shared/611026827939610b4d9529c4'],['byteXL','https://app.bytexl.ai/@pandraladharmakovidh']]},
+  neuron:{title:'NEURON ★', kicker:'Plate 01 · AI / ML', body:`<p>A local-first machine-learning workbench in the browser. Organize examples, train bounded models on-device, compare versions, and export only when you choose.</p><p class="stack">TypeScript · TensorFlow.js · WebRTC · IndexedDB</p>`, links:[['Live demo','https://neuron-drab.vercel.app'],['Source',GH+'/NEURON']]},
+  findout:{title:'Find_out ★', kicker:'Plate 02 · Security', body:`<p>AI digital-risk platform protecting brands from online impersonation. Scans social media and app stores, detecting look-alike names and cloned accounts.</p><p class="stack">AI · Digital Risk · Brand Protection</p>`, links:[['Live demo','https://findout-henna.vercel.app'],['Source',GH+'/Find_out']]},
+  aitools:{title:'AI Tools Directory ★', kicker:'Plate 03 · Directory', body:`<p>A curated directory of 10,590 AI tools organized across 19 categories — a practical map of the AI tool landscape.</p><p class="stack">JavaScript · Curation · Search</p>`, links:[['Live demo','https://ai-tools-directory-two-xi.vercel.app'],['Source',GH+'/ai-tools-directory']]},
+  agent:{title:'AI Developer Agent', kicker:'Plate 07', body:`<p>Autonomous AI-powered software engineering system: understands tasks, plans execution, analyzes files, and runs dev tools.</p><p class="stack">Agents · Automation</p>`, links:[['Live demo','https://ai-agent-developer.vercel.app'],['Source',GH+'/Ai-agent-developer']]},
+  finsight:{title:'FinSight', kicker:'Plate 08 · Finance', body:`<p>Full-stack personal finance dashboard: accounts, transactions, budgets, savings goals, debts, and recurring payments.</p><p class="stack">React · Node · PostgreSQL</p>`, links:[['Live demo','https://finsight-gamma-three.vercel.app/'],['Source',GH+'/Finsight']]},
+  editorx:{title:'EDITOR X', kicker:'Plate 09', body:`<p>Browser-based development environment — a full IDE experience, anywhere.</p><p class="stack">Web IDE</p>`, links:[['Live demo','https://editor-x-seven.vercel.app'],['Source',GH+'/editor-x']]},
+  phishguard:{title:'PhishGuard', kicker:'Plate 10', body:`<p>Phishing simulation platform for security-awareness training and cybersecurity education.</p><p class="stack">Security · Education</p>`, links:[['Live demo','https://phishing-simulation-tool.bytexl.live/'],['Source',GH+'/phishguard-phishing-simulation']]},
+  ridelink:{title:'RideLink', kicker:'Plate 11', body:`<p>Android app that simplifies booking Uber rides for others by turning shared location into pickup and destination data.</p><p class="stack">Android · Location</p>`, links:[['Source',GH+'/book-ride-for-others']]},
+  unrestricted:{title:'Unrestricted AI Interface', kicker:'Plate 12', body:`<p>Experimental AI interface exploring the boundaries of AI-powered chat and interaction.</p><p class="stack">Experiment · AI</p>`, links:[['Source',GH+'/unrestricted-ai-interface']]},
+  pydsa:{title:'Python DSA', kicker:'Plate 13', body:`<p>A steady practice of data structures and algorithms in Python — the quiet gym behind the shipped work.</p><p class="stack">Python · DSA</p>`, links:[['Source',GH+'/py-dsa-']]},
+  aegisflow:{title:'AegisFlow ★', kicker:'Plate 04 · Traffic', body:`<p>Self-contained Layer-7 traffic controller, reverse-proxy load balancer, and resilience engine — closed-loop adaptive routing, rate limiting, caching, and circuit breaking with live observability.</p><p class="stack">JavaScript · Load Balancing · Resilience</p>`, links:[['Live demo','https://aegisflow-rose.vercel.app'],['Source',GH+'/AegisFlow']]},
+  minor:{title:'MINOR ★', kicker:'Plate 05 · Child Safety', body:`<p>Android child-safety site and app that promotes protection without restricting freedom — guardian dashboard, screen-time controls, web protection, and AI capabilities.</p><p class="stack">Android · Child Safety</p>`, links:[['Live demo','https://minor-app-ashy.vercel.app'],['Source',GH+'/Minor-']]},
+  portfolio:{title:'Portfolio ★', kicker:'Plate 06 · Portfolio', body:`<p>A cinematic, single-page portfolio built as a night orchard — a scroll-driven WebGL camera walk through project doors, a skill tree with thirty hanging fruits, a photo gallery, and a contact afterlight.</p><p class="stack">WebGL · Three.js · HTML</p>`, links:[['Live demo','https://kovidh-portfolio.vercel.app'],['Source',GH+'/portfolio']]},
+  briefready:{title:'BriefReady', kicker:'Plate 14 · Briefing', body:`<p>Turns a vague client message into a reviewable draft brief — separating what the client actually said from what is unclear or missing, with every claim quoted and verified, privately in your browser.</p><p class="stack">Browser-only · No backend</p>`, links:[['Live demo','https://briefready-kappa.vercel.app'],['Source',GH+'/BriefReady']]},
+  quicklink:{title:'QuickLink Studio', kicker:'Plate 15 · Python', body:`<p>Full-stack URL shortener and click-analytics dashboard: custom aliases, expiration dates, total clicks, and a seven-day activity chart — dependency-free Python with SQLite.</p><p class="stack">Python · SQLite · Analytics</p>`, links:[['Source',GH+'/Full-Stack-URL-Shortener-Click-Analytics-Dashboard']]},
   arsenal:{title:'The Arsenal', kicker:'30 skills · one craft', body:`<p><b>Frontend:</b> React.js, JavaScript, TypeScript, HTML5, CSS3, Responsive Web Design.</p><p><b>Backend:</b> Node.js, Express.js, REST API, PostgreSQL, SQL, Database Design.</p><p><b>AI / ML:</b> Artificial Intelligence, Machine Learning, LLMs, AI Agents, Generative AI, TensorFlow, API Integration.</p><p><b>Engineering:</b> Full Stack Development, Software Engineering, Git, GitHub, Debugging, Testing/QA.</p><p><b>Additional:</b> React Native, Expo, Python, Web Development, Supabase.</p>`, links:[['Portfolio skill tree','https://kovidh-portfolio.vercel.app'],['GitHub',GH]]},
 };
 const READ = [
  `<h2>Cover</h2><p><b>Pandrala Dharma Kovidh</b> — AI Developer · Software Builder · Code Artist. Hyderabad, India.</p><p>“AI is my co-pilot, not my autopilot.”</p>`,
- `<h2>The Builder</h2><p>Software-engineering student (B.Tech CSE · AI &amp; ML) and full-stack developer shipping real, working systems.</p><p>10 shipped projects · 30 skills · 1,012 AI tools indexed · HacXLerate 2026 Round 2.</p><p>B.Tech CSE (AI &amp; ML), SMEC Hyderabad, 2025–2029. Open to internships, freelance builds, and collaborations.</p>`,
+ `<h2>The Builder</h2><p>Software-engineering student (B.Tech CSE · AI &amp; ML) and full-stack developer shipping real, working systems.</p><p>15 shipped projects · 30 skills · 10,590 AI tools indexed · 19 AI categories.</p><p>B.Tech CSE (AI &amp; ML), SMEC Hyderabad, 2025–2029. Open to internships, freelance builds, and collaborations.</p>`,
  `<h2>The Arsenal</h2><p><b>Frontend:</b> React.js, JavaScript, TypeScript, HTML5, CSS3, Responsive Web Design.</p><p><b>Backend:</b> Node.js, Express.js, REST API, PostgreSQL, SQL, Database Design.</p><p><b>AI / ML:</b> Artificial Intelligence, Machine Learning, LLMs, AI Agents, Generative AI, TensorFlow, API Integration.</p><p><b>Engineering:</b> Full Stack Development, Git, GitHub, Debugging, Testing/QA, React Native, Expo, Python, Supabase.</p>`,
- `<h2>Featured Plates</h2><p><b>NEURON</b> — local-first ML workbench in the browser.</p><p><b>Find_out</b> — AI digital-risk / brand impersonation detection.</p><p><b>AI Tools Directory</b> — 1,012 tools across 19 categories.</p>`,
- `<h2>The Shelf</h2><p>AI Developer Agent · FinSight · EDITOR X · PhishGuard · RideLink · Unrestricted AI Interface · Python DSA.</p><p>Every commit = one step forward. Every ship = one dream realized.</p>`,
+ `<h2>Featured Plates</h2><p><b>NEURON</b> — local-first ML workbench in the browser.</p><p><b>Find_out</b> — AI digital-risk / brand impersonation detection.</p><p><b>AI Tools Directory</b> — 10,590 tools across 19 categories.</p>`,
+ `<h2>The Shelf</h2><p><b>Starred first:</b> NEURON · Find_out · AI Tools Directory · AegisFlow · MINOR · Portfolio.</p><p>Then AI Developer Agent · FinSight · EDITOR X · PhishGuard · RideLink · Unrestricted AI Interface · Python DSA · BriefReady · QuickLink Studio.</p><p>Every commit = one step forward. Every ship = one dream realized.</p>`,
  `<h2>Correspondence</h2><p>Portfolio · GitHub · LinkedIn · Instagram · Email · Phone.</p><p>Open to interesting projects, collaboration inquiries, and technical discussions.</p>`,
 ];
 const params=new URLSearchParams(location.search);
@@ -179,11 +184,14 @@ function renderHotspots(){
     b.style.left=h.x+'%'; b.style.top=h.y+'%'; b.style.width=h.w+'%'; b.style.height=h.h+'%';
     b.setAttribute('aria-label',h.label||'Open');
     b.title=h.label||'';
-    b.addEventListener('pointerdown',e=>e.stopPropagation());
-    b.addEventListener('click',e=>{ e.stopPropagation();
+    let pressX=0, pressY=0, lastActivate=0;
+    const activate=()=>{ const now=Date.now(); if(now-lastActivate<600) return; lastActivate=now;
       if(h.href){ if(/^(mailto:|tel:)/.test(h.href)) location.href=h.href; else window.open(h.href,'_blank','noopener'); }
-      else if(h.modal){ openModal(h.modal); }
-    });
+      else if(h.modal){ openModal(h.modal); } };
+    b.addEventListener('pointerdown',e=>{ e.stopPropagation(); pressX=e.clientX; pressY=e.clientY; });
+    b.addEventListener('pointerup',e=>{ e.stopPropagation();
+      if(Math.hypot(e.clientX-pressX,e.clientY-pressY)<28) activate(); });
+    b.addEventListener('click',e=>{ e.stopPropagation(); activate(); });
     hotLayer.appendChild(b);
   }
 }
@@ -191,12 +199,12 @@ function openModal(key){
   const m=MODALS[key]; if(!m) return;
   modalCard.innerHTML=`<div class="m-kicker">${m.kicker||''}</div><h2>${m.title}</h2><div class="m-body">${m.body}</div><div class="m-links">${(m.links||[]).map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t} ↗</a>`).join('')}</div><button class="m-close" aria-label="Close">×</button>`;
   modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
-  modalCard.querySelector('.m-close').onclick=closeModal;
+  modalCard.querySelector('.m-close').onclick=closeModal; modalCard.querySelector('.m-close').focus();
 }
 function openRead(){
   modalCard.innerHTML=`<div class="m-kicker">Readable plate · ${pad(index+1)}</div><div class="m-body read">${READ[index]}</div><div class="m-links"><a href="${GH}" target="_blank" rel="noopener">GitHub ↗</a><a href="https://kovidh-portfolio.vercel.app" target="_blank" rel="noopener">Portfolio ↗</a></div><button class="m-close" aria-label="Close">×</button>`;
   modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
-  modalCard.querySelector('.m-close').onclick=closeModal;
+  modalCard.querySelector('.m-close').onclick=closeModal; modalCard.querySelector('.m-close').focus();
 }
 function closeModal(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }
 modal.addEventListener('click',e=>{ if(e.target===modal) closeModal(); });
@@ -272,8 +280,9 @@ Promise.all([preload(), fetch('hotspots.json').then(r=>r.json()).catch(()=>[]) ]
   HOTSPOTS=hot||[]; loading.style.display='none'; layout(); setBase(0); updateUI();
   new ResizeObserver(layout).observe(pages);
   if(shotMode){initShot();return;}
-  if(params.has('plate')){ const i=clamp(parseInt(params.get('plate'),10),0,SPREADS.length-1); index=i; setBase(i); updateUI(); }
+  const hasPlate=params.has('plate');
+  if(hasPlate){ const i=clamp(parseInt(params.get('plate'),10),0,SPREADS.length-1); index=i; setBase(i); updateUI(); }
   setZoom(1.04);
-  riffle();
+  if(!hasPlate) riffle();
 });
 })();

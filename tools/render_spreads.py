@@ -43,6 +43,11 @@ p{font-size:28px;line-height:1.55;font-weight:380;color:rgba(34,28,21,.90);max-w
 .plate .n{font-family:'JetBrains Mono',monospace;font-size:16px;letter-spacing:.18em;color:rgba(34,28,21,.52);margin-bottom:6px}
 .plate .desc{font-size:23px;line-height:1.45;color:rgba(34,28,21,.84);margin-top:7px;max-width:56ch}
 .plate .meta{font-family:'JetBrains Mono',monospace;font-size:16px;letter-spacing:.05em;color:#8a5a30;margin-top:8px}
+.plate.compact{padding:11px 0 10px}
+.plate.compact .n{font-size:14px;margin-bottom:4px}
+.plate.compact h3{font-size:34px;margin-bottom:5px}
+.plate.compact .desc{font-size:20px;line-height:1.38;margin-top:4px}
+.plate.compact .meta{font-size:14px;margin-top:5px}
 .hot{cursor:pointer;position:relative}
 .hot::after{content:"";position:absolute;inset:-6px -8px;border-radius:10px;border:1.5px dashed rgba(138,90,48,0);transition:border-color .15s,background .15s;pointer-events:none}
 .hot:hover::after{border-color:rgba(138,90,48,.55);background:rgba(154,106,62,.07)}
@@ -75,10 +80,11 @@ def page(side, inner, foot=None, botanic=None):
 def shot(src):
     return f'<div class="shot-wrap"><span class="tape"></span><span class="tape r"></span><img class="shot" src="../sketchbook/assets/projects/{src}" alt=""></div>'
 
-def plate(n, title, desc, meta, modal, shot_src=None):
+def plate(n, title, desc, meta, modal, shot_src=None, compact=False):
     s = shot(shot_src) if shot_src else ''
     m = f'<div class="meta">{meta}</div>' if meta else ''
-    return f'<div class="plate hot" data-modal="{modal}" data-label="{title}"><div class="n">{n}</div><h3>{title}</h3>{s}<div class="desc">{desc}</div>{m}</div>'
+    cls = 'plate compact hot' if compact else 'plate hot'
+    return f'<div class="{cls}" data-modal="{modal}" data-label="{title}"><div class="n">{n}</div><h3>{title}</h3>{s}<div class="desc">{desc}</div>{m}</div>'
 
 spreads = []
 
@@ -108,14 +114,14 @@ right = '''
 <div class="kicker">Field Notes</div>
 <p style="margin-bottom:4px">My work spans private in-browser AI, autonomous developer agents, security platforms, and production dashboards. I care about clean architecture, evidence-based AI, and performance under real constraints.</p>
 <div class="statgrid">
-  <div class="stat"><b>10</b><span>Shipped projects</span></div>
+  <div class="stat"><b>15</b><span>Shipped projects</span></div>
   <div class="stat"><b>30</b><span>Skills in the tree</span></div>
-  <div class="stat"><b>1,012</b><span>AI tools indexed</span></div>
-  <div class="stat"><b>R2</b><span>HacXLerate 2026</span></div>
+  <div class="stat"><b>10,590</b><span>AI tools indexed</span></div>
+  <div class="stat"><b>19</b><span>AI categories</span></div>
 </div>
 <div class="rule"></div>
 <h3>Education</h3>
-<p class="small">B.Tech CSE (AI &amp; ML) — SMEC Hyderabad, 2025–2029.<br>Class XII MPC — Sri Chaitanya, 74%.</p>
+<p class="small">B.Tech CSE (AI &amp; ML) — SMEC Hyderabad, 2025–2029.<br>Class XII MPC — Sri Chaitanya, 79%.</p>
 <h3 style="margin-top:18px">Current mission</h3>
 <p class="small">Open to internships, freelance builds, and collaborations in full-stack and AI engineering.</p>
 '''
@@ -146,29 +152,33 @@ left = f'''
 '''
 right = f'''
 <div class="kicker">Main Doors</div>
-{plate('PLATE 03 · DIRECTORY','AI Tools Directory','A curated directory of 1,012 AI tools organized across 19 categories — a practical map of the AI tool landscape.','JavaScript · Curation · Search','aitools','aitools.jpg')}
+{plate('PLATE 03 · DIRECTORY','AI Tools Directory','A curated directory of 10,590 AI tools organized across 19 categories — a practical map of the AI tool landscape.','JavaScript · Curation · Search','aitools','aitools.jpg')}
 <div class="rule"></div>
 <p class="small">These are the three big doors of the portfolio: open them to step inside the stack, the story, and the live build.</p>
-<div class="quote">Ten doors.<br>Ten worlds I built.</div>
+<div class="quote">Fifteen doors.<br>Fifteen worlds I built.</div>
 '''
 spreads.append(('featured', page('left', left, ('Featured','04')), page('right', right, ('NEURON · Find_out · AI Tools','Live builds'))))
 
 left = f'''
 <div class="kicker">04 · The Shelf</div>
-{plate('PLATE 04','AI Developer Agent','Autonomous AI-powered software engineering system: understands tasks, plans execution, analyzes files, and runs dev tools.','Agents · Automation','agent')}
-{plate('PLATE 05 · FINANCE','FinSight','Full-stack personal finance dashboard: accounts, transactions, budgets, savings goals, debts, and recurring payments.','React · Node · PostgreSQL','finsight')}
-{plate('PLATE 06','EDITOR X','Browser-based development environment — a full IDE experience, anywhere.','Web IDE','editorx')}
-{plate('PLATE 07','PhishGuard','Phishing simulation platform for security-awareness training and cybersecurity education.','Security · Education','phishguard')}
+{plate('PLATE 04 ★','AegisFlow ★','Layer-7 traffic controller and reverse-proxy load balancer with adaptive routing, rate limiting, caching, and circuit breaking.','Traffic · Resilience · Node.js','aegisflow',compact=True)}
+{plate('PLATE 05 ★','MINOR ★','Android child-safety site and app — protection without restricting freedom, with guardian dashboard and screen-time controls.','Android · Child Safety','minor',compact=True)}
+{plate('PLATE 06 ★','Portfolio ★','Cinematic WebGL portfolio — a night-orchard scroll experience with project doors, a skill tree, and a photo gallery.','WebGL · Three.js','portfolio',compact=True)}
+{plate('PLATE 07','AI Developer Agent','Autonomous AI-powered software engineering system: understands tasks, plans execution, analyzes files, and runs dev tools.','Agents · Automation','agent',compact=True)}
+{plate('PLATE 08 · FINANCE','FinSight','Full-stack personal finance dashboard: accounts, transactions, budgets, savings goals, debts, and recurring payments.','React · Node · PostgreSQL','finsight',compact=True)}
+{plate('PLATE 09','EDITOR X','Browser-based development environment — a full IDE experience, anywhere.','Web IDE','editorx',compact=True)}
 '''
 right = f'''
 <div class="kicker">More Plates</div>
-{plate('PLATE 08','RideLink','Android app that simplifies booking Uber rides for others by turning shared location into pickup and destination data.','Android · Location','ridelink')}
-{plate('PLATE 09','Unrestricted AI Interface','Experimental AI interface exploring the boundaries of AI-powered chat and interaction.','Experiment · AI','unrestricted')}
-{plate('PLATE 10','Python DSA','A steady practice of data structures and algorithms in Python — the quiet gym behind the shipped work.','Python · DSA','pydsa')}
-<div class="rule"></div>
-<p class="small mono">EVERY COMMIT = ONE STEP FORWARD · EVERY SHIP = ONE DREAM REALIZED</p>
+{plate('PLATE 10','PhishGuard','Phishing simulation platform for security-awareness training and cybersecurity education.','Security · Education','phishguard',compact=True)}
+{plate('PLATE 11','RideLink','Android app that simplifies booking Uber rides for others by turning shared location into pickup and destination data.','Android · Location','ridelink',compact=True)}
+{plate('PLATE 12','Unrestricted AI Interface','Experimental AI interface exploring the boundaries of AI-powered chat and interaction.','Experiment · AI','unrestricted',compact=True)}
+{plate('PLATE 13','Python DSA','A steady practice of data structures and algorithms in Python — the quiet gym behind the shipped work.','Python · DSA','pydsa',compact=True)}
+{plate('PLATE 14','BriefReady','Turns a vague client message into a reviewable draft brief — every claim quoted and verified, privately in your browser.','Browser-only · Briefing','briefready',compact=True)}
+{plate('PLATE 15','QuickLink Studio','Full-stack URL shortener and click-analytics dashboard with custom aliases and seven-day activity charts.','Python · SQLite · Analytics','quicklink',compact=True)}
+<p class="small mono" style="margin-top:14px">EVERY COMMIT = ONE STEP FORWARD · EVERY SHIP = ONE DREAM REALIZED</p>
 '''
-spreads.append(('shelf', page('left', left, ('Projects','05')), page('right', right, ('The Shelf','10 repositories'))))
+spreads.append(('shelf', page('left', left, ('Projects','05')), page('right', right, ('The Shelf','15 repositories'))))
 
 left = '''
 <div class="kicker">05 · Correspondence</div>
@@ -187,7 +197,7 @@ right = '''
 <p>This profile is bound as a sketchbook: paper, ink, and a few moving pages. The work inside is real — repositories, live demos, and field notes from Hyderabad.</p>
 <div class="rule"></div>
 <h3>Elsewhere</h3>
-<p class="small">byteXL · HackerRank · HacXLerate 2026<br>Open to interesting projects, collaboration inquiries, and technical discussions.</p>
+<p class="small">byteXL · HackerRank<br>Open to interesting projects, collaboration inquiries, and technical discussions.</p>
 <div class="quote">See you in the<br>next commit.</div>
 <div style="display:flex;justify-content:flex-end;margin-top:30px"><div class="seal">KD</div></div>
 '''
